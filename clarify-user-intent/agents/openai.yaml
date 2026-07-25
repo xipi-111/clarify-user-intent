@@ -1,0 +1,4 @@
+interface:
+  display_name: "需求澄清与任务定义"
+  short_description: "将模糊目标转化为可直接交给 AI 执行的明确需求文件"
+  default_prompt: "使用 $clarify-user-intent 将我的模糊想法澄清为可直接交给 AI 执行的需求文件。"
